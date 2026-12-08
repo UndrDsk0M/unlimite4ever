@@ -12,4 +12,8 @@ cuase Im Iranian
 You can know more in [My GitHub](https://github.com/UndrDsk0M)
 ## tell me if there is anything i should unlock :
 ### support@example.com
-By UndrDskM 
+By UndrDskM
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
